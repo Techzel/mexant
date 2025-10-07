@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+	<link rel="stylesheet" href="css/style.css">
+	<script src="https://cdn.tailwindcss.com"></script>
+	<title>Mexant</title>
+
+	<script>
+		tailwind.config = {
+			theme: {
+				extend: {
+					boxShadow: {
+						gray: '0 0 10px #D1D5DB',
+					},
+				},
+			},
+		}
+	</script>
+</head>
+
+<body>
+	<main>
+		<header>
+			<nav class="fixed right-0 left-0 top-0 flex justify-between items-center h-20 px-24 bg-gray-800 text-white">
+				<a href="#">
+					<img src="public/images/web-logo.png" width="160" alt="Website Logo">
+				</a>
+				<ul class="flex items-center gap-12 text-sm">
+					<li><a class="hover:text-orange-500" href="#homepage">Home</a></li>
+					<li><a class="hover:text-orange-500" href="#services">Services</a></li>
+					<li><a class="hover:text-orange-500" href="#about">About</a></li>
+					<li><a class="hover:text-orange-500" href="#">Pages<i class="fa-solid fa-caret-down ml-1"></i></a></li>
+					<li><a class="hover:text-orange-500" href="#testimonials">Testimonials</a></li>
+					<button class="bg-green-600 py-2 px-4 rounded">Contact Support</button>
+				</ul>
+			</nav>
+		</header>
+		<section id="homepage" class="w-full h-screen flex flex-col justify-center gap-10 px-24">
+			<h1 class="text-6xl font-bold text-white leading-tight">
+				Best One in Town <br> & Crypto <span class="text-orange-700">Services</span>
+			</h1>
+			<p class="text-white">
+				When you browse through different tags on TemplateMo website, you can see a variety of <br>
+				CSS templates which are responsive website designs for different individual needs. Please <br>
+				tell your friends about our website. Thank you.
+			</p>
+			<div class="space-x-4">
+				<button class="bg-green-600 text-white px-7 py-3 rounded">Discover More</button>
+				<button class="bg-orange-700 text-white px-7 py-3 rounded">Contact us</button>
+			</div>
+		</section>
+		<section id="services" class="flex justify-center px-24 my-32 gap-8">
+			<div class="flex flex-col items-center gap-6">
+				<div class="flex items-center gap-8 rounded w-[636px] py-10 px-8 shadow-gray">
+					<i class="fas fa-archive text-green-500 text-6xl"></i>
+					<div class="space-y-4">
+						<h4 class="text-xl font-semibold">CSS Templates</h4>
+						<p class="text-sm">TemplateMo website is the best for you to explore and <br> download free website templates.</p>
+					</div>
+				</div>
+				<div class="flex items-center gap-6 shadow-gray rounded w-[636px] py-10 px-8">
+					<i class="fas fa-charging-station text-green-500 text-6xl"></i>
+					<div class="space-y-4">
+						<h4 class="text-xl font-semibold">Responsive Designs</h4>
+						<p class="text-sm">All of our CSS templates are 100% free to use for commercial <br> or business websites.</p>
+					</div>
+				</div>
+				<div class="flex items-center gap-6 shadow-gray rounded w-[636px] py-10 px-8">
+					<i class="fas fa-archway text-green-500 text-6xl"></i>
+					<div class="space-y-4">
+						<h4 class="text-xl font-semibold">Fast Customer Support</h4>
+						<p class="text-sm">Do not be hesitated to contact us if you have any question or <br> concern about our templates.</p>
+					</div>
+				</div>
+			</div>
+			<div class="flex flex-col items-center gap-6">
+				<div class="flex items-center gap-6 shadow-gray rounded w-[636px] py-10 px-8">
+					<i class="fas fa-cloud text-green-600 text-6xl"></i>
+					<div class="space-y-4">
+						<h4 class="text-xl font-semibold">HTML5 Web Pages</h4>
+						<p class="text-sm">Templates are based on Bootstrap 5 CSS framework. You can easily adapt or modify based on your needs.</p>
+					</div>
+				</div>
+				<div class="flex items-center gap-6 shadow-gray rounded w-[636px] py-10 px-8">
+					<i class="fas fa-suitcase text-green-600 text-6xl"></i>
+					<div class="space-y-4">
+						<h4 class="text-xl font-semibold">Mobile and Tablet ready!</h4>
+						<p class="text-sm">Our HTML CSS templates are well-tested on mobile, tablet, and desktop compatibility.</p>
+					</div>
+				</div>
+				<div class="flex items-center gap-6 shadow-gray rounded w-[636px] py-10 px-8">
+					<i class="fas fa-puzzle-piece text-green-600 text-6xl"></i>
+					<div class="space-y-4">
+						<h4 class="text-xl font-semibold">Fully Customizable</h4>
+						<p class="text-sm">If you have any idea or suggestion about new templates, feel free to let us know.</p>
+					</div>
+				</div>
+			</div>
+		</section>
+		<div id="cta" class="flex justify-between items-center px-24">
+			<p class="text-white text-4xl font-bold leading-normal">
+				Business <span class="text-green-500">Solutions</span> and <br>
+				<span class="text-orange-700">Crypto</span> Investments
+			</p>
+			<div class="space-x-4">
+				<button class="bg-green-600 text-white px-7 py-3 rounded">
+					<a href="#">Discover More</a>
+				</button>
+				<button class="bg-orange-700 text-white px-7 py-3 rounded">
+					<a href="#">Contact Us</a>
+				</button>
+			</div>
+		</div>
+
+		<section id="about" class="flex flex-col justify-start px-24 my-32">
+			<div class="text-center mb-20 leading-10">
+				<h6 class="text-orange-600 font-bold uppercase">About us</h6>
+				<h4 class="text-4xl font-bold">Know Us Better</h4>
+			</div>
+			<div class="flex justify-between">
+				<div>
+					<div class="space-x-6">
+						<span class="text-lg text-orange-600 font-semibold shadow-gray px-6 py-3 rounded cursor-pointer">Web Design</span>
+						<span class="text-lg font-semibold shadow-gray px-6 py-3 rounded cursor-pointer">Graphics</span>
+						<span class="text-lg font-semibold shadow-gray px-6 py-3 rounded cursor-pointer">Web Coding</span>
+					</div>
+					<table class="w-[50rem] border-separate border-spacing-y-12 mt-8">
+						<tr class="text-left border-b">
+							<th>Project Title</th>
+							<th>Budget</th>
+							<th>Deadline</th>
+							<th>Client</th>
+						</tr>
+						<tr class="shadow-sm">
+							<td class="text-green-600 font-medium">Website Redesign</td>
+							<td>$1,500 to $2,200</td>
+							<td>2022 Dec 12</td>
+							<td>Web Biz</td>
+						</tr>
+						<tr class="shadow-sm">
+							<td class="text-green-600 font-medium">Website Renovation</td>
+							<td>$2,500 to $3,600</td>
+							<td>2022 Dec 10</td>
+							<td>Online Ads</td>
+						</tr>
+						<tr class="shadow-sm">
+							<td class="text-green-600 font-medium">Marketing Plan</td>
+							<td>$2,500 to $4,200</td>
+							<td>2022 Dec 8</td>
+							<td>Web Biz</td>
+						</tr>
+						<tr class="shadow-sm">
+							<td class="text-green-600 font-medium">All-new Website</td>
+							<td>$3,000 to $6,600</td>
+							<td>2022 Dec 2</td>
+							<td>Web Presence</td>
+						</tr>
+					</table>
+				</div>
+				<div>
+					<h4 class="font-bold text-xl leading-10">
+						Please tell us about your idea <br> and how you want it to be
+					</h4>
+					<p class="my-8 text-sm leading-loose">
+						You are allowed to use this template for your <br>
+						websites. You are <span class="font-bold">NOT allowed</span> to redistribute <br>
+						the template ZIP file on any other template <br>
+						websites.
+					</p>
+					<p class="text-md text-sm leading-loose mb-12">
+						Thank you for downloading and using our <br>
+						templates. Please tell your friends about our <br>
+						website.
+					</p>
+					<a class="bg-green-600 text-white px-6 py-3 rounded hover:opacity-95" href="#">Discover More</a>
+				</div>
+			</div>
+		</section>
+		<div id="form-section" class="flex items-center justify-between px-24">
+			<div>
+				<img src="public/images/form-lg.png" alt="Form Image">
+			</div>
+			<div>
+				<div class="mb-14 leading-loose">
+					<h6 class="text-orange-600 uppercase font-bold">your freedom</h6>
+					<h4 class="text-white text-4xl font-bold">Get a Financial Plan</h4>
+				</div>
+				<form action="">
+					<div class="flex gap-6">
+						<div>
+							<label class="text-white text-sm" for="name">Your Name</label> <br>
+							<input class="w-60 text-white mt-2 py-2 bg-gray-500 rounded" type="name" id="name" name="name" required autocomplete="on">
+						</div>
+						<div>
+							<label class="text-white text-sm" for="email">Your Email</label> <br>
+							<input class="w-60 text-white mt-2 py-2 bg-gray-500 rounded" type="email" id="email" name="email required">
+						</div>
+					</div>
+					<div class="py-6">
+						<label class="text-white text-sm" for="subject">Subject</label> <br>
+						<input class="w-[31.5rem] text-white mt-2 py-2 bg-gray-500 rounded" type="text" id="subject" name="subject" required>
+					</div>
+					<div>
+						<fieldset>
+							<label class="text-sm text-white" for="reason">Your Reason</label> <br>
+							<select class="w-[31.5rem] py-2 mt-2 bg-gray-500 rounded text-white text-sm" id="reason" name="reason">
+								<option value="option">Choose an Option</option>
+								<option value="banking">Online Banking</option>
+								<option value="financial">Financial Control</option>
+								<option value="profit">Yearly Profit</option>
+								<option value="investment">Crypto Investment</option>
+							</select>
+						</fieldset>
+					</div>
+					<div>
+						<input class="mt-8 bg-orange-600 text-white py-2 px-8 rounded cursor-pointer" type="submit" value="submit Now">
+					</div>
+				</form>
+			</div>
+		</div>
+		<section id="testimonials" class="flex flex-col px-24 my-32 items-center justify-center">
+			<div class="text-center leading-10 mb-20">
+				<h5 class="text-orange-700 uppercase font-bold">Testimonials</h5>
+				<h2 class="text-4xl font-bold">What They Say</h2>
+			</div>	
+			<div class="flex items-center gap-16 pl-12 shadow-gray overflow-hidden">
+				<div>
+					<span class="text-white text-4xl bg-green-500 py-2 px-3 rounded">
+						<i class="fa fa-quote-left"></i>
+					</span>
+					<p class="my-8 italic">
+						“Donec et nunc massa. Nullam non felis dignissim, dapibus turpis semper, vulputate <br>
+						lorem. Nam volutpat posuere tellus, in porttitor justo interdum nec. Aenean in <br>
+						dapibus risus, in euismod ligula. Aliquam vel scelerisque elit.”
+					</p>
+					<h4 class="font-semibold text-xl">David Eigenberg</h4>
+					<span class="text-green-700 font-medium">CTO of Mexant</span>
+				</div>
+				<div>
+					<img src="/public/images/testimonials-cto.jpg" alt="CTO Profile">
+				</div>		
+			</div>
+			<div>
+				<span class="text-7xl text-orange-600 cursor-pointer">.</span>
+				<span class="text-7xl text-orange-600 cursor-pointer">.</span>
+				<span class="text-7xl text-orange-600 cursor-pointer">.</span>
+			</div>
+		</section>
+	</main>
+	<footer class="flex items-center justify-center flex-col bg-gray-800 text-white text-sm h-20">
+		<p>Copyright © 2022 Mexant Co., Ltd. All Rights Reserved.</p>
+		<p>Designed by <a class="text-orange-500" href="#">TemplateMo</a></p>
+	</footer>
+</body>
+</html>
